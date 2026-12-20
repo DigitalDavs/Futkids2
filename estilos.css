@@ -12,6 +12,9 @@ img { max-width:100%; display:block; }
 /* Portada */
 .portada { background:var(--azul); color:#fff; padding:28px 0 64px; }
 .portada .logo { width:110px; }
+.barra-superior { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.reloj { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.15); border-radius:999px;
+         padding:8px 16px; font-size:16px; font-weight:700; color:#fff; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .portada .grid { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; margin-top:28px; }
 .etiqueta { color:var(--amarillo); font-weight:700; letter-spacing:.08em; font-size:14px; text-transform:uppercase; }
 h1 { font-size:46px; line-height:1.1; margin:12px 0 18px; }
@@ -88,5 +91,6 @@ footer { background:#071320; color:#8693a0; text-align:center; font-size:14px; p
   .tarjetas { max-width:420px; margin:0 auto; }
   .flotante { display:flex; }
   .lamina { flex-basis:82%; }
+  .reloj { font-size:14px; padding:6px 12px; }
   .flecha { display:none; }
 }

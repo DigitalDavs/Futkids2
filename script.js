@@ -66,3 +66,15 @@ document.addEventListener("DOMContentLoaded", function () {
     pintarPuntos();
   });
 });
+
+// Reloj en tiempo real (hora de Colombia), arriba a la derecha.
+document.addEventListener("DOMContentLoaded", function () {
+  const reloj = document.querySelector("[data-reloj]");
+  if (!reloj) return;
+  const formato = new Intl.DateTimeFormat("es-CO", {
+    timeZone: "America/Bogota", hour: "numeric", minute: "2-digit", second: "2-digit", hour12: true
+  });
+  function actualizar() { reloj.textContent = formato.format(new Date()); }
+  actualizar();
+  setInterval(actualizar, 1000);
+});
